@@ -1,0 +1,31 @@
+.infoBox {
+    width: 360px;
+    margin: 20px auto;
+    transition: transform 0.3s ease;
+}
+
+.infoBox .MuiCard-root {
+    background: rgba(255, 255, 255, 0.1);
+    /* color: #fff; */
+    backdrop-filter: blur(15px);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(184, 3, 250, 0.3);
+    transition: all 0.3s ease;
+}
+
+.infoBox .MuiCard-root:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(247, 13, 215, 0.5);
+}
+
+.infoBox p {
+    margin: 6px 0;
+    font-size: 15px;
+    /* color: black; */
+}
+
+.infoBox .MuiTypography-root {
+    /* color: #fff; */
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}

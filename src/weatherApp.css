@@ -1,0 +1,17 @@
+.weather-app {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    min-height: 100vh;
+    /* background: linear-gradient(to right, #4facfe, #00f2fe); */
+    font-family: 'Roboto', sans-serif;
+    color: #242726;
+}
+
+.weather-app h2 {
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 5px rgba(214, 4, 251, 0.377);
+}
