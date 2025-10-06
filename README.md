@@ -62,4 +62,4 @@ git clone https://github.com/yourusername/weather-app.git
 
 OpenWeatherMap API
 
-Note: You need a free API key from OpenWeatherMap to run the app.
+Note: You need a free API key from OpenWeatherMap to run the app.  
