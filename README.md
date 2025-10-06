@@ -1,16 +1,65 @@
-# React + Vite
+# 🌤️ Weather App by Datal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **Weather Application** built with **React** and **Material-UI** that fetches real-time weather data from the **OpenWeatherMap API**.  
+This app allows users to search for any city and view detailed weather information with smooth animations.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🔹 Features
 
-## React Compiler
+- ✅ Search weather by city name.
+- ✅ Display detailed information:  
+  - Temperature  
+  - Min & Max Temperature  
+  - Feels Like  
+  - Humidity  
+  - Pressure  
+  - Weather Description
+- ✅ Smooth animated transitions between cities using **Framer Motion**.
+- ✅ Error handling for unavailable or incorrect city names.
+- ✅ Modern and responsive UI with **Material-UI components**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Frontend:** React, Material-UI  
+- **Animation:** Framer Motion  
+- **API:** OpenWeatherMap API  
+- **Styling:** CSS, Material-UI  
+
+---
+
+## 💻 Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/weather-app.git
+
+2.Navigate to the project folder:
+    Navigate to the project folder:
+
+3. Install dependencies:
+    Install dependencies:
+
+4. Start the development server:
+    npm start
+
+5. Open http://localhost:3000 to view the app in the browser.
+
+##⚡ Usage
+
+1. Enter the name of any city in the search input.
+
+2. Click Search button or press Enter.
+
+3. View the weather information with smooth animations.
+
+4. If the city is not available, a friendly error message will be displayed.
+
+🔗 API Reference
+
+OpenWeatherMap API
+
+Note: You need a free API key from OpenWeatherMap to run the app.
