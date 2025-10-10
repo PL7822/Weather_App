@@ -1,5 +1,7 @@
 # 🌤️ Weather App by Datal
 
+## 🌐 Portfolio: [pritam-lendale](https://portfolio-master-pritam.netlify.app/)
+
 A modern **Weather Application** built with **React** and **Material-UI** that fetches real-time weather data from the **OpenWeatherMap API**.  
 This app allows users to search for any city and view detailed weather information with smooth animations.
 
